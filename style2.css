@@ -1,0 +1,15 @@
+#list li{
+    padding: 5px;
+    margin: 2px 0;
+}
+
+.removed{
+    color: red;
+    font-weight: bold;
+}
+
+#remove-count {
+    color: green;
+    font-weight: bold;
+    margin-top: 10px;
+}

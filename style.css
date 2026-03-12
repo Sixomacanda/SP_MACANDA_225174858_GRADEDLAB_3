@@ -1,0 +1,9 @@
+#words span {
+    text-decoration: underline;
+    margin-right: 5px;
+}
+
+#count {
+    margin-top: 10px;
+    font-weight: bold;
+}
